@@ -22,3 +22,7 @@ This Chrome extension allows you to clear the cache for the current domain with 
 ## Credits
 
 - **Author:** Tony & Gemini
+
+## License
+
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
